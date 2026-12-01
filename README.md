@@ -23,9 +23,9 @@ Unlike cloud compressors that impose upload limits, throttle speeds, or compromi
 
 Drop any video into the **Ingestion Zone** (or load a direct disk path), pick **Neural Compact (~75% Space Cut)** or dial in an exact target MB with the **Target Bitstream Output** slider, and click **`START COMPRESSION`**. Argus encodes at **5x–7x realtime** on NVENC with live progress telemetry and opens a side-by-side Result Deck when finished.
 
-<video src="assets/videos/argus-single-compression.mp4" controls autoplay loop muted playsinline width="100%"></video>
+![Argus 75% Zero-Loss Compression](assets/videos/argus-single-compression.gif)
 
-> **Direct Video:** [Watch `argus-single-compression.mp4` (1920×1080 FHD · 2.1 MB)](assets/videos/argus-single-compression.mp4)
+> **Full HD Video:** [Watch `argus-single-compression.mp4` (1920×1080 FHD · 2.1 MB)](assets/videos/argus-single-compression.mp4)
 
 ---
 
@@ -33,9 +33,9 @@ Drop any video into the **Ingestion Zone** (or load a direct disk path), pick **
 
 Switch to the **`BATCH MATRIX`** tab (or click **`BATCH SELECTION`** / **`INGEST FOLDER`**) to queue dozens of videos or an entire folder at once. Configure unified **Basic** or **Pro Advanced** compression settings across the entire queue, choose a destination folder, and monitor per-file and total batch progress in real time.
 
-<video src="assets/videos/argus-batch-compression.mp4" controls autoplay loop muted playsinline width="100%"></video>
+![Argus Batch Compression Matrix](assets/videos/argus-batch-compression.gif)
 
-> **Direct Video:** [Watch `argus-batch-compression.mp4` (1920×1080 FHD · 1.3 MB)](assets/videos/argus-batch-compression.mp4)
+> **Full HD Video:** [Watch `argus-batch-compression.mp4` (1920×1080 FHD · 1.3 MB)](assets/videos/argus-batch-compression.mp4)
 
 ---
 
@@ -43,9 +43,9 @@ Switch to the **`BATCH MATRIX`** tab (or click **`BATCH SELECTION`** / **`INGEST
 
 Unlock granular encoding control in **`PRO BITSTREAM MATRIX`**, automate workflows with the **Headless CLI**, iterate instantly with **`CHANGE VIDEO`** and **`RECOMPRESS / TWEAK SETTINGS`**, and deploy cleanly via the custom Rust **`ArgusInstaller.exe`** (complete with a self-relocating zero-leftover uninstaller).
 
-<video src="assets/videos/argus-pro-features.mp4" controls autoplay loop muted playsinline width="100%"></video>
+![Argus Pro Bitstream Matrix & CLI](assets/videos/argus-pro-features.gif)
 
-> **Direct Video:** [Watch `argus-pro-features.mp4` (1920×1080 FHD · 1.4 MB)](assets/videos/argus-pro-features.mp4)
+> **Full HD Video:** [Watch `argus-pro-features.mp4` (1920×1080 FHD · 1.4 MB)](assets/videos/argus-pro-features.mp4)
 
 ---
 
